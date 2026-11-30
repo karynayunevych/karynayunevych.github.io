@@ -195,15 +195,42 @@ const devContent = ModeContent(
   ],
   // ✏️ Pon aquí tus tecnologías reales
   skills: [
+    Tr.all('HTML / CSS'),
+    Tr.all('JavaScript'),
+    Tr.all('PHP'),
+    Tr.all('Java'),
+    Tr.all('SQL'),
     Tr.all('Flutter'),
     Tr.all('Dart'),
+    Tr('Python (básico)', 'Python (basic)', 'Python (базовый)', 'Python (базовий)'),
     Tr.all('Git'),
     Tr.all('GitHub'),
-    Tr.all('HTML / CSS'),
-    Tr.all('SQL'),
+    Tr('Testing QA manual', 'Manual QA testing', 'Ручное тестирование', 'Ручне тестування'),
   ],
   projectsTitle: Tr('Proyectos', 'Projects', 'Проекты', 'Проєкти'),
   projects: [
+    ProjectItem(
+      title: Tr('Web de PLANFORM', 'PLANFORM website', 'Сайт PLANFORM', 'Сайт PLANFORM'),
+      description: Tr(
+        'Web corporativa de un centro de formación de Valladolid, hecha en WordPress e integrada con su CRM. La desarrollé de principio a fin: diseño, maquetación y personalización con PHP y JavaScript.',
+        'Corporate website for a training centre in Valladolid, built with WordPress and integrated with its CRM. I built it end to end: design, layout and customisation with PHP and JavaScript.',
+        'Корпоративный сайт учебного центра в Вальядолиде на WordPress с интеграцией CRM. Сделала его полностью: дизайн, вёрстка и доработка на PHP и JavaScript.',
+        'Корпоративний сайт навчального центру у Вальядоліді на WordPress з інтеграцією CRM. Зробила його повністю: дизайн, верстка та доопрацювання на PHP і JavaScript.',
+      ),
+      tags: ['WordPress', 'PHP', 'JavaScript', 'HTML', 'CSS', 'CRM'],
+      url: 'https://planform.es',
+    ),
+    ProjectItem(
+      title: Tr('Festividades · proyecto final DAM', 'Festividades · DAM final project', 'Festividades · дипломный проект DAM', 'Festividades · дипломний проєкт DAM'),
+      description: Tr(
+        'App multiplataforma para consultar las festividades de distintos países, guardarlas en favoritos y organizarlas en un calendario propio. Cuentas con verificación por email. Desarrollada con Scrum.',
+        'Cross-platform app to browse holidays from different countries, save favourites and organise them in a personal calendar. User accounts with email verification. Built with Scrum.',
+        'Мультиплатформенное приложение: праздники разных стран, избранное и личный календарь. Аккаунты с подтверждением по email. Разработано по Scrum.',
+        'Мультиплатформний застосунок: свята різних країн, обране та особистий календар. Акаунти з підтвердженням через email. Розроблено за Scrum.',
+      ),
+      tags: ['Flutter', 'Dart', 'Firebase', 'Scrum'],
+      url: 'https://github.com/karynayunevych/app_festividades',
+    ),
     ProjectItem(
       title: Tr('Este portfolio', 'This portfolio', 'Это портфолио', 'Це портфоліо'),
       description: Tr(
@@ -214,26 +241,6 @@ const devContent = ModeContent(
       ),
       tags: ['Flutter', 'Dart', 'GitHub Pages'],
       url: 'https://github.com/karynayunevych/karynayunevych.github.io',
-    ),
-    ProjectItem(
-      title: Tr('Próximo proyecto', 'Next project', 'Следующий проект', 'Наступний проєкт'),
-      description: Tr(
-        'Aquí irá mi siguiente proyecto.',
-        'My next project will live here.',
-        'Здесь будет мой следующий проект.',
-        'Тут буде мій наступний проєкт.',
-      ),
-      placeholder: true,
-    ),
-    ProjectItem(
-      title: Tr('Próximo proyecto', 'Next project', 'Следующий проект', 'Наступний проєкт'),
-      description: Tr(
-        'Aquí irá otro proyecto.',
-        'Another project will live here.',
-        'Здесь будет ещё один проект.',
-        'Тут буде ще один проєкт.',
-      ),
-      placeholder: true,
     ),
   ],
 );

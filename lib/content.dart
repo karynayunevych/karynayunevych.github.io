@@ -23,7 +23,12 @@ class Profile {
   static const instagramUrl = 'https://www.instagram.com/yunevych_karyna/';
 
   /// CV en PDF (el archivo está en web/). Déjalo vacío ('') para ocultar el botón.
-  static const cvUrl = 'https://karynayunevych.github.io/CV_Karyna_Yunevych_ES_1.pdf';
+  static const cvUrl = Tr(
+    'https://karynayunevych.github.io/CV_Karyna_Yunevych_ES_1.pdf',
+    'https://karynayunevych.github.io/CV_Karyna_Yunevych_EN.pdf',
+    'https://karynayunevych.github.io/CV_Karyna_Yunevych_EN.pdf',
+    'https://karynayunevych.github.io/CV_Karyna_Yunevych_EN.pdf',
+  );
 
   /// Ciudad y disponibilidad (se muestra en Contacto).
   static const location = Tr(

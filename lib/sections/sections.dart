@@ -400,12 +400,11 @@ class ContactBlock extends StatelessWidget {
               spacing: 12,
               runSpacing: 12,
               children: [
-                if (Profile.cvUrl.isNotEmpty)
-                  _ContactButton(
-                    icon: Icons.download_outlined,
-                    label: context.tr(S.downloadCv),
-                    url: Profile.cvUrl,
-                  ),
+                _ContactButton(
+                  icon: Icons.download_outlined,
+                  label: context.tr(S.downloadCv),
+                  url: context.tr(Profile.cvUrl),
+                ),
                 if (Profile.email.isNotEmpty)
                   _ContactButton(
                     icon: Icons.mail_outline,

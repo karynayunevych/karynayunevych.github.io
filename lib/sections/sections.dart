@@ -211,7 +211,16 @@ class _ProjectCardState extends State<ProjectCard> {
             children: [
               SizedBox(
                 height: 170,
-                child: CustomPaint(
+                child: project.image != null
+                    ? Image.network(
+                        project.image!,
+                        fit: BoxFit.cover,
+                        alignment: Alignment.topCenter,
+                        errorBuilder: (context, error, stack) => CustomPaint(
+                          painter: dark ? _CodeCoverPainter(p, widget.index) : _DesignCoverPainter(p, widget.index),
+                        ),
+                      )
+                    : CustomPaint(
                   painter: dark
                       ? _CodeCoverPainter(p, widget.index)
                       : _DesignCoverPainter(p, widget.index),

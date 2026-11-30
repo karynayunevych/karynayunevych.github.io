@@ -223,6 +223,7 @@ const devContent = ModeContent(
       ),
       tags: ['WordPress', 'PHP', 'JavaScript', 'HTML', 'CSS', 'CRM'],
       url: 'https://planform.es',
+      image: 'proj-planform.jpg',
     ),
     ProjectItem(
       title: Tr('Festividades · proyecto final DAM', 'Festividades · DAM final project', 'Festividades · дипломный проект DAM', 'Festividades · дипломний проєкт DAM'),
@@ -234,6 +235,7 @@ const devContent = ModeContent(
       ),
       tags: ['Flutter', 'Dart', 'Firebase', 'Scrum'],
       url: 'https://github.com/karynayunevych/app_festividades',
+      image: 'proj-festividades.jpg',
     ),
     ProjectItem(
       title: Tr('Este portfolio', 'This portfolio', 'Это портфолио', 'Це портфоліо'),

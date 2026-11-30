@@ -64,6 +64,7 @@ class ProjectItem {
     required this.description,
     this.tags = const [],
     this.url,
+    this.image,
     this.placeholder = false,
   });
 
@@ -71,6 +72,9 @@ class ProjectItem {
   final Tr description;
   final List<String> tags;
   final String? url;
+
+  /// Captura del proyecto (archivo en web/). Si es null, se dibuja la portada genérica.
+  final String? image;
 
   /// true = tarjeta de "Próximamente".
   final bool placeholder;
@@ -241,6 +245,7 @@ const devContent = ModeContent(
       ),
       tags: ['Flutter', 'Dart', 'GitHub Pages'],
       url: 'https://github.com/karynayunevych/karynayunevych.github.io',
+      image: 'proj-portfolio.jpg',
     ),
   ],
 );
